@@ -1,0 +1,7 @@
+{
+  "input": "./petstore.json",
+  "output": "./generated",
+  "aiBaseUrl": "https://api.minimaxi.com/v1",
+  "aiApiKey": "sk-xxx",
+  "aiModel": "MiniMax-M2"
+}

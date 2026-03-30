@@ -1,0 +1,28 @@
+{
+  "name": "swagger-fe-codegen",
+  "version": "1.0.0",
+  "description": "从 Swagger/OpenAPI 文档自动生成前端代码骨架（API 请求层 + TypeScript 类型）",
+  "main": "src/index.js",
+  "bin": {
+    "swagger-fe-codegen": "src/index.js"
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "generate": "node src/index.js",
+    "generate:pages": "node src/index.js --pages",
+    "generate:validate": "node src/index.js --validate"
+  },
+  "keywords": ["swagger", "openapi", "codegen", "typescript", "api"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "@apidevtools/swagger-parser": "^10.1.0",
+    "handlebars": "^4.7.8",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  }
+}

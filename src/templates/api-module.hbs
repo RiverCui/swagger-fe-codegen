@@ -1,0 +1,19 @@
+// ============================================================
+// {{tag}} 模块 — 由 swagger-fe-codegen 自动生成
+// ============================================================
+
+import { request } from '../request';
+{{#if typeImports}}
+import type { {{typeImports}} } from '../types';
+{{/if}}
+
+{{#each functions}}
+/**
+ * {{summary}}
+ * {{method}} {{path}}
+ */
+export async function {{name}}({{{signature}}}): Promise<{{responseType}}> {
+{{{bodyCode}}}
+}
+
+{{/each}}

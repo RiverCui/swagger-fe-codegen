@@ -1,0 +1,17 @@
+// ============================================================
+// 此文件由 swagger-fe-codegen 自动生成，请勿手动修改
+// 生成时间: {{generatedAt}}
+// ============================================================
+
+{{#each interfaces}}
+{{#if description}}/** {{description}} */
+{{/if}}
+export interface {{name}} {
+{{#each fields}}
+{{#if comment}}  /** {{comment}} */
+{{/if}}
+  {{name}}{{optional}}: {{{tsType}}};
+{{/each}}
+}
+
+{{/each}}
